@@ -1,0 +1,9 @@
+faster-whisper
+pyaudio
+pyttsx3
+requests
+duckduckgo-search
+SpeechRecognition
+pyperclip
+flask
+python-dotenv
